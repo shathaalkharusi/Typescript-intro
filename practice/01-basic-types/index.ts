@@ -9,9 +9,9 @@
 // Ana 25 false 3 Berlin
 
 let username: string = "Ana";
-let age: number = "25";
-let isAdmin: boolean = "no";
-let scores: number[] = [10, 20, "30"];
-let city: string = 42;
+let age: number = 25;
+let isAdmin: boolean = false;
+let scores: number[] = [10, 20, 30];
+let city: string = "Berlin";
 
 console.log(username, age, isAdmin, scores.length, city);

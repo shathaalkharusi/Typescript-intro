@@ -12,19 +12,19 @@
 // true
 // 15
 
-function add(a, b) {
+function add(a: number, b: number): number {
   return a + b;
 }
 
-function greet(name) {
+function greet(name: string): string {
   return "Hello, " + name;
 }
 
-function isAdult(age) {
+function isAdult(age: number): boolean {
   return age >= 18;
 }
 
 console.log(add(2, 3));
 console.log(greet("Ana"));
 console.log(isAdult(20));
-console.log(add("10", 5));
+console.log(add(10, 5));

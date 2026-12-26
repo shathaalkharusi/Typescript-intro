@@ -27,13 +27,13 @@ const posts: Post[] = [
 function titleOf(id: number): string {
   const post = posts.find((item) => item.id === id);
 
-  return post.title;
+  return post?.title || "Not found";
 }
 
 function likesOf(id: number): number {
   const post = posts.find((item) => item.id === id);
 
-  return post.likes;
+  return post?.likes?? 0;
 }
 
 console.log(titleOf(1));

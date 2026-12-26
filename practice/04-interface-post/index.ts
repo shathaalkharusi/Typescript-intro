@@ -12,7 +12,16 @@
 // 3
 
 // Write the interface Post here.
-
+interface Post {
+    
+      id: number;
+      author: string;
+      title: string;
+      text: string;
+      createdAt: string;
+      updatedAt: string;
+      likes?: number;
+    }
 const posts: Post[] = [
   { id: 1, author: "Ana", title: "Hello", text: "First post", createdAt: "2026-12-20", updatedAt: "2026-12-20" },
   { id: 2, author: "Max", title: "News", text: "Second post", createdAt: "2026-12-21", updatedAt: "2026-12-22", likes: 3 },

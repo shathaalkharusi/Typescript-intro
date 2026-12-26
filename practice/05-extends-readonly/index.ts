@@ -16,8 +16,12 @@ interface User {
 
 // Write the interface Admin here.
 
+
+interface Admin extends User {
+  permissions: string[];
+}
+
 function rename(user: User, name: string): void {
-  user.id = 99;
   user.name = name;
 }
 
@@ -25,7 +29,11 @@ function describe(admin: Admin): string {
   return admin.name + " " + admin.id + " " + admin.permissions.join("+");
 }
 
-const admin: Admin = { id: 1, name: "Ana", permissions: ["delete", "edit"] };
+const admin: Admin = { 
+  id: 1,
+  name: "Ana",
+  permissions: ["delete", "edit"] 
+};
 
 rename(admin, "Anna");
 console.log(describe(admin));

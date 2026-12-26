@@ -22,6 +22,7 @@ const items: Item[] = [
 ];
 
 // Write the type SortOrder here.
+type SortOrder = "newest" | "oldest"; 
 
 function sortItems(list: Item[], order: SortOrder): Item[] {
   const sorted = [...list].sort((a, b) => a.created - b.created);
@@ -34,4 +35,4 @@ function ids(list: Item[]): string {
 
 console.log(ids(sortItems(items, "newest")));
 console.log(ids(sortItems(items, "oldest")));
-console.log(ids(sortItems(items, "newset")));
+console.log(ids(sortItems(items, "newest")));
